@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>🎬 Cinéma Le Régal 🍿</title>
     <style>
-        /* =========================================
-           1. VARIABLES ET BASE DU SITE
-        ========================================= */
+        /*1. VARIABLES ET BASE DU SITE*/
 
         :root {
             --rouge: #801d2d;
@@ -24,18 +22,22 @@
         }
 
         body {
+            padding-top: 110px;
             margin: 0;
             font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
+            line-height: 1.5;
             color: var(--texte);
             background-color: var(--ivoire);
         }
 
-        /* =========================================
-           2. EN-TÊTE
-        ========================================= */
+        /*2. EN-TÊTE*/
 
         header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
             padding: 2rem 1rem;
             text-align: center;
             color: var(--blanc);
@@ -46,21 +48,16 @@
         header h1 {
             margin: 0;
             font-size: 1.8rem;
-            letter-spacing: 1px;
         }
 
-        /* =========================================
-           3. NAVIGATION
-        ========================================= */
+        /*3. NAVIGATION*/
 
         nav {
             background-color: var(--rouge);
             min-height: 8px;
         }
 
-        /* =========================================
-           4. CONTENU PRINCIPAL
-        ========================================= */
+        /*4. CONTENU PRINCIPAL*/
 
         main {
             width: 100%;
@@ -97,9 +94,7 @@
             margin-bottom: 0.5rem;
         }
 
-        /* =========================================
-           5. TABLEAU RESPONSIVE
-        ========================================= */
+        /*5. TABLEAU RESPONSIVE*/
 
         .table-container {
             width: 100%;
@@ -119,13 +114,13 @@
         caption {
             padding: 1rem;
             color: var(--rouge-fonce);
-            font-size: 1.3rem;
+            font-size: 1.5rem;
             font-weight: bold;
         }
 
         th,
         td {
-            padding: 0.9rem;
+            padding: 1rem;
             border: 1px solid #ddd5cc;
         }
 
@@ -137,11 +132,11 @@
         thead th {
             border-color: var(--rouge-fonce);
         }
-
+        /* tableau zébré */
         tbody tr:nth-child(even) {
             background-color: var(--gris);
         }
-
+        /* ligne en surbrillance au survol */
         tbody tr:hover {
             background-color: #f0dfc3;
             transition: background-color 0.2s ease;
@@ -156,9 +151,7 @@
             text-align: center;
         }
 
-        /* =========================================
-           6. FORMULAIRE DE RÉSERVATION
-        ========================================= */
+        /*6. FORMULAIRE DE RÉSERVATION*/
 
         form {
             display: flex;
@@ -189,7 +182,7 @@
             border: 1px solid #cfc5b9;
             border-radius: 5px;
         }
-
+        /* accessibilité */
         input:focus-visible,
         select:focus-visible,
         button:focus-visible,
@@ -214,9 +207,7 @@
             background-color: var(--rouge-fonce);
         }
 
-        /* =========================================
-           7. IMAGE ET LIENS
-        ========================================= */
+        /*7. IMAGE ET LIENS*/
 
         section img {
             display: block;
@@ -251,9 +242,7 @@
             background-color: var(--rouge-fonce);
         }
 
-        /* =========================================
-           8. PIED DE PAGE
-        ========================================= */
+        /*8. PIED DE PAGE*/
 
         footer {
             min-height: 50px;
@@ -264,58 +253,14 @@
             border-top: 4px solid var(--or);
         }
 
-        /* =========================================
-           9. TABLETTE : À PARTIR DE 768 PX
-        ========================================= */
+        /*9. RESPONSIVE À PARTIR DE 768 PX*/
 
         @media (min-width: 768px) {
-
-            header {
-                padding: 2.5rem 1rem;
-            }
-
-            header h1 {
-                font-size: 2.4rem;
-            }
-
-            main {
-                padding: 2rem;
-            }
-
-            section {
-                padding: 2rem;
-            }
 
             table {
                 min-width: 0;
             }
-
-            th,
-            td {
-                padding: 1rem;
-            }
         }
-
-        /* =========================================
-           10. DESKTOP : À PARTIR DE 1024 PX
-        ========================================= */
-
-        @media (min-width: 1024px) {
-
-            header h1 {
-                font-size: 2.8rem;
-            }
-
-            main {
-                padding: 2.5rem;
-            }
-
-            section {
-                margin-bottom: 2.5rem;
-                padding: 2.5rem;
-            }
-        }
-
     </style>
 </head>
 
